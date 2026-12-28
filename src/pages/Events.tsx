@@ -23,6 +23,17 @@ const Events: React.FC = () => {
   const [registering, setRegistering] = useState(false);
   const [selectedPhoto, setSelectedPhoto] = useState<string | null>(null);
 
+  const cottagePhotos = [
+    '/dec-11-event/welcome-screen.jpg',
+    '/dec-11-event/team-wall.jpg',
+    '/dec-11-event/team-thank-you-wall.jpg',
+    '/dec-11-event/childrens-cottage-volunteers.jpg',
+    '/dec-11-event/toy-cleaning-play-gym.jpg',
+    '/dec-11-event/toy-cleaning-shelves.jpg',
+    '/dec-11-event/holiday-lights.jpg',
+    '/dec-11-event/holiday-wrapping.jpg',
+  ];
+
   const foodbankPhotos = [
     '/june-20-event/WhatsApp Image 2026-08-06 at 7.27.55 PM.jpeg',
     '/june-20-event/WhatsApp Image 2026-08-06 at 7.27.57 PM.jpeg',
@@ -100,10 +111,10 @@ const Events: React.FC = () => {
 
           <div
             className="mb-8 cursor-pointer overflow-hidden rounded-xl border border-gray-700 hover:border-red-600 transition-all"
-            onClick={() => setSelectedPhoto('/dec-11-event/childrens-cottage-volunteers.jpg')}
+            onClick={() => setSelectedPhoto('/dec-11-event/welcome-screen.jpg')}
           >
             <img
-              src="/dec-11-event/childrens-cottage-volunteers.jpg"
+              src="/dec-11-event/welcome-screen.jpg"
               alt="SOBA Calgary members volunteering at the Children's Cottage Society"
               className="w-full h-auto"
             />
@@ -119,6 +130,10 @@ const Events: React.FC = () => {
                 <MapPin size={16} className="text-red-600" />
                 Children's Cottage Society, Calgary, AB
               </div>
+              <div className="flex items-center gap-2">
+                <Users size={16} className="text-red-600" />
+                7 Volunteers
+              </div>
             </div>
 
             <div className="space-y-4 text-gray-300 leading-relaxed">
@@ -132,6 +147,25 @@ const Events: React.FC = () => {
                 We extend our sincere appreciation to all members who participated and to the Children's Cottage Society for the opportunity to serve.
               </p>
               <p className="italic">Together, we continue to make a difference in our community.</p>
+            </div>
+          </div>
+          {/* Event Photos */}
+          <div className="mt-8">
+            <h3 className="text-2xl font-bold text-white mb-6 text-center">Event Photos</h3>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+              {cottagePhotos.map((src, i) => (
+                <div
+                  key={src}
+                  className="relative group cursor-pointer overflow-hidden rounded-lg border border-gray-700 hover:border-red-600 transition-all"
+                  onClick={() => setSelectedPhoto(src)}
+                >
+                  <img
+                    src={src}
+                    alt={`Children's Cottage Volunteering - Photo ${i + 1}`}
+                    className="w-full aspect-[4/3] object-cover object-top group-hover:scale-110 transition-transform duration-300"
+                  />
+                </div>
+              ))}
             </div>
           </div>
         </div>

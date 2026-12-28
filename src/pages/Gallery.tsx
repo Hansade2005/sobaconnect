@@ -6,7 +6,14 @@ const Gallery: React.FC = () => {
 
   const images = [
     // Children's Cottage Volunteering - December 2026 (Most Recent)
-    { id: 401, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/childrens-cottage-volunteers.jpg' },
+    { id: 401, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/welcome-screen.jpg' },
+    { id: 402, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/team-wall.jpg' },
+    { id: 403, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/team-thank-you-wall.jpg' },
+    { id: 404, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/childrens-cottage-volunteers.jpg' },
+    { id: 405, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/toy-cleaning-play-gym.jpg' },
+    { id: 406, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/toy-cleaning-shelves.jpg' },
+    { id: 407, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/holiday-lights.jpg' },
+    { id: 408, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/holiday-wrapping.jpg' },
     // Calgary Food Bank Volunteer - June 2026
     { id: 301, title: 'Calgary Food Bank Volunteer', category: 'Volunteers', image: encodeURI('/june-20-event/WhatsApp Image 2026-08-06 at 7.27.55 PM.jpeg') },
     { id: 302, title: 'Calgary Food Bank Volunteer', category: 'Volunteers', image: encodeURI('/june-20-event/WhatsApp Image 2026-08-06 at 7.27.57 PM.jpeg') },
@@ -104,7 +111,7 @@ const Gallery: React.FC = () => {
                 <img
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
+                  className={`w-full h-48 object-cover ${item.image.startsWith('/dec-11-event/') ? 'object-top' : ''} group-hover:scale-110 transition-transform duration-300`}
                 />
                 <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-all flex items-center justify-center">
                   <div className="text-center opacity-0 group-hover:opacity-100 transition-opacity">
