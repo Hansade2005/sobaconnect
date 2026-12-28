@@ -89,11 +89,59 @@ const Events: React.FC = () => {
         </div>
       </section>
 
-      {/* Recent Event - Calgary Food Bank Volunteer */}
+      {/* Recent Event - Children's Cottage Volunteering */}
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-10">
             <span className="inline-block bg-red-600/20 text-red-400 text-sm font-semibold px-4 py-1 rounded-full mb-4">Recent Event</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">SOBA Calgary Gives Back – Volunteering at Children's Cottage</h2>
+            <p className="text-gray-400 text-lg">December 11, 2026</p>
+          </div>
+
+          <div
+            className="mb-8 cursor-pointer overflow-hidden rounded-xl border border-gray-700 hover:border-red-600 transition-all"
+            onClick={() => setSelectedPhoto('/dec-11-event/childrens-cottage-volunteers.jpg')}
+          >
+            <img
+              src="/dec-11-event/childrens-cottage-volunteers.jpg"
+              alt="SOBA Calgary members volunteering at the Children's Cottage Society"
+              className="w-full h-auto"
+            />
+          </div>
+
+          <div className="card">
+            <div className="flex flex-wrap gap-4 text-sm text-gray-400 mb-6">
+              <div className="flex items-center gap-2">
+                <Calendar size={16} className="text-red-600" />
+                Friday, December 11, 2026
+              </div>
+              <div className="flex items-center gap-2">
+                <MapPin size={16} className="text-red-600" />
+                Children's Cottage Society, Calgary, AB
+              </div>
+            </div>
+
+            <div className="space-y-4 text-gray-300 leading-relaxed">
+              <p>
+                On December 11, 2026, members of SOBA Calgary came together for a meaningful volunteering initiative at the Children's Cottage Society in Calgary, dedicating their time and energy to supporting children and families in need.
+              </p>
+              <p>
+                This initiative reflects our commitment to community service, compassion, solidarity and making a positive impact beyond our association.
+              </p>
+              <p>
+                We extend our sincere appreciation to all members who participated and to the Children's Cottage Society for the opportunity to serve.
+              </p>
+              <p className="italic">Together, we continue to make a difference in our community.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Past Event - Calgary Food Bank Volunteer */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block bg-red-600/20 text-red-400 text-sm font-semibold px-4 py-1 rounded-full mb-4">Past Event</span>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">SOBA Calgary Volunteer Services at the Calgary Food Bank</h2>
             <p className="text-gray-400 text-lg">June 20, 2026</p>
           </div>
