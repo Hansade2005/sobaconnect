@@ -5,7 +5,9 @@ const Gallery: React.FC = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const images = [
-    // Calgary Food Bank Volunteer - June 2026 (Most Recent)
+    // Children's Cottage Volunteering - December 2026 (Most Recent)
+    { id: 401, title: "Children's Cottage Volunteering", category: 'Volunteers', image: '/dec-11-event/childrens-cottage-volunteers.jpg' },
+    // Calgary Food Bank Volunteer - June 2026
     { id: 301, title: 'Calgary Food Bank Volunteer', category: 'Volunteers', image: encodeURI('/june-20-event/WhatsApp Image 2026-08-06 at 7.27.55 PM.jpeg') },
     { id: 302, title: 'Calgary Food Bank Volunteer', category: 'Volunteers', image: encodeURI('/june-20-event/WhatsApp Image 2026-08-06 at 7.27.57 PM.jpeg') },
     { id: 303, title: 'Calgary Food Bank Volunteer', category: 'Volunteers', image: encodeURI('/june-20-event/WhatsApp Image 2026-08-06 at 7.27.58 PM.jpeg') },
